@@ -1,0 +1,35 @@
+
+CODSOFT DATA ANALYTICS INTERNSHIP
+TASK 2: EXPLORATORY DATA ANALYSIS
+
+1. PROJECT OVERVIEW
+This project analyzes a retail customer dataset using Python and Pandas.
+
+2. DATASET SUMMARY
+Total Customers: 9
+Average Customer Age: 27.89
+Average Purchase Amount: 3133.33
+Total Purchase Amount: 28200.00
+
+3. BUSINESS FINDINGS
+Highest Sales City: Mysore
+Highest Average Purchase Gender: Female
+
+4. ANALYSIS TECHNIQUES
+- Descriptive Statistics
+- Groupby Analysis
+- IQR Outlier Detection
+- Correlation Analysis
+- Histogram
+- Bar Charts
+- Scatter Plot
+- Box Plot
+
+5. CONCLUSION
+The analysis demonstrates how Python can be used to summarize
+customer data, explore purchasing patterns, detect unusual values,
+and visualize trends to support business decisions.
+
+NOTE:
+The dataset is synthetic and small. Findings are illustrative
+and should not be generalized to real customers.
